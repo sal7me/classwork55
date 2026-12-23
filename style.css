@@ -1,0 +1,25 @@
+*{
+
+}
+h1{
+  color: #49c012;
+  font-size: larger;
+  background-color: royalblue;
+  width: 250px;
+}
+span{
+  color: red;
+  size: 90px;
+}
+div{
+ width: 250px;
+ background-color: gold;
+}
+h3{
+  background-color: red;
+  width: 250px;
+}
+img{
+   width: 250px;
+  height: 300px;
+}
