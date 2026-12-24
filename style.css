@@ -2,6 +2,7 @@
 
 }
 h1{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
   color: #49c012;
   font-size: larger;
   background-color: royalblue;
@@ -16,6 +17,7 @@ div{
  background-color: gold;
 }
 h3{
+  
   background-color: red;
   width: 250px;
 }
