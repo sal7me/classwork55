@@ -19,6 +19,9 @@ h3{
   background-color: red;
   width: 250px;
 }
+p{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
 img{
    width: 250px;
   height: 300px;
